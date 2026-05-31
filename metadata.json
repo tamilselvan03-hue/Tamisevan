@@ -1,0 +1,6 @@
+{
+  "name": "OLED Display Control",
+  "description": "Custom OLED battery saver, high-contrast saturation controls, eye warmth calibration, and visualizer tool for superior night reading.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

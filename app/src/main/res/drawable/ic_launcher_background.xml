@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="108"
+                android:endY="108"
+                android:startX="0"
+                android:startY="0"
+                android:type="linear">
+                <item
+                    android:color="#000000"
+                    android:offset="0.0" />
+                <item
+                    android:color="#1A1A1A"
+                    android:offset="0.6" />
+                <item
+                    android:color="#0D2E27"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Accent OLED energy saving subtle grid -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M9,0v108 M19,0v108 M29,0v108 M39,0v108 M49,0v108 M59,0v108 M69,0v108 M79,0v108 M89,0v108 M99,0v108"
+        android:strokeWidth="0.5"
+        android:strokeColor="#1F1FFA00" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M0,9h108 M0,19h108 M0,29h108 M0,39h108 M0,49h108 M0,59h108 M0,69h108 M0,79h108 M0,89h108 M0,99h108"
+        android:strokeWidth="0.5"
+        android:strokeColor="#1F1FFA00" />
+</vector>
